@@ -1,4 +1,5 @@
-- 👋 Hi, I’m @adamrsmith80
+<h1> 👋 Hi, I'm Adam 👋 </h1>
+
 - 👀 I’m interested in AI/ML
 - 🌱 I’m currently learning AI/ML concepts and starting on basic projects
 - 💞️ I’m looking to collaborate on learning 
