@@ -7,6 +7,10 @@
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 
+<h2> About Me </h2>
+Technology Product Analysts @ State Farm
+
+
 <!---
 adamrsmith80/adamrsmith80 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
